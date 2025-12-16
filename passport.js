@@ -1,6 +1,8 @@
 // passport.js
 import passport from "passport";
 import { Strategy as TwitterStrategy } from "passport-twitter";
+import dotenv from 'dotenv';
+dotenv.config();
 
 const cb = process.env.TWITTER_CALLBACK || "http://localhost:5000/auth/twitter/callback";
 
